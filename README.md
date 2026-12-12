@@ -5,9 +5,8 @@ lightbox, an about section and contact links. It is a **scaffold**: drop your ow
 folder, run one command, and the gallery builds itself.
 
 No frameworks, no build step and no npm. It is plain HTML, CSS and JavaScript, plus one small Python script.
-It works when you double-click `index.html` and also when you host it for free on GitHub Pages.
-
-**Live site:** <https://mezba1565.github.io/graphic-design-portfolio/>
+It runs **fully offline**: double-click `index.html` and it opens in your browser straight from disk. It loads
+no fonts, scripts or images from the internet. You can also put it online later if you want to (see below).
 
 ![Portfolio home page with the sample gallery](docs/screenshot.png)
 
@@ -136,10 +135,10 @@ Empty links are hidden. You can add other keys such as `facebook`, `youtube`, `x
 > Your email address will be public on the website and in this repository once you push it. Use an
 > address you are happy to share, or leave `email` empty and rely on LinkedIn or Behance.
 
-## Run it
+## Run it (offline)
 
-- **Simplest:** double-click `index.html`. It works straight from disk (`file://`).
-- **Local web server** (closest to the real hosted site):
+- **Simplest:** double-click `index.html`. It works straight from disk (`file://`), with Wi-Fi off.
+- **Local web server** (optional, closest to a hosted site):
 
   ```bash
   python -m http.server 8000
@@ -147,9 +146,10 @@ Empty links are hidden. You can add other keys such as `facebook`, `youtube`, `x
 
   Then open <http://127.0.0.1:8000>.
 
-## Publish it free on GitHub Pages
+## Optional: publish it free on GitHub Pages
 
-Pages is already switched on for this repository (see the live site link at the top). To publish a fork or a copy:
+The portfolio does not need hosting. GitHub Pages is **not** switched on for this repository. If you
+later want a public website, you can turn it on yourself:
 
 1. Push the repository to GitHub.
 2. On GitHub, go to **Settings → Pages**.
@@ -159,7 +159,8 @@ Pages is already switched on for this repository (see the live site link at the 
 Keep the empty `.nojekyll` file: without it GitHub Pages skips folders that start with `_`, and the
 sample images in `images/_samples/` would not load.
 
-Every time you add work, run `python tools/build_gallery.py`, then commit and push. The site updates by itself.
+Every time you add work, run `python tools/build_gallery.py`. If Pages is on, commit and push and the site
+updates by itself.
 
 ## Project structure
 
