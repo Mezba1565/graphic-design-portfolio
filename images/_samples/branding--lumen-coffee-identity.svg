@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f4ecdf"/>
+  <circle cx="400" cy="220" r="92" fill="#3b2418"/>
+  <ellipse cx="400" cy="220" rx="38" ry="58" fill="#f4ecdf" transform="rotate(-25 400 220)"/>
+  <path d="M381 174 C 414 204, 386 238, 420 268" stroke="#3b2418" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <text x="409" y="385" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="18" fill="#3b2418">LUMEN</text>
+  <text x="404" y="424" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="8" fill="#a0613a">COFFEE ROASTERS · DHAKA</text>
+  <g>
+    <rect x="235" y="480" width="56" height="56" rx="10" fill="#3b2418"/>
+    <rect x="303" y="480" width="56" height="56" rx="10" fill="#a0613a"/>
+    <rect x="371" y="480" width="56" height="56" rx="10" fill="#e3b77c"/>
+    <rect x="439" y="480" width="56" height="56" rx="10" fill="#1f6f5c"/>
+    <rect x="507" y="480" width="56" height="56" rx="10" fill="#fffaf2" stroke="#d9cbb5" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="16" y="16" width="86" height="26" rx="13" fill="#000" fill-opacity=".55"/>
+    <text x="59" y="34" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">SAMPLE</text>
+  </g>
+</svg>

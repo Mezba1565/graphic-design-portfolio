@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850">
+  <rect width="600" height="850" fill="#f2f0eb"/>
+  <circle cx="410" cy="240" r="170" fill="#e63b2e"/>
+  <circle cx="230" cy="300" r="70" fill="none" stroke="#111" stroke-width="3"/>
+  <rect x="60" y="430" width="480" height="14" fill="#111"/>
+  <text x="56" y="532" font-family="Helvetica, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-3" fill="#111">DESIGN</text>
+  <text x="56" y="624" font-family="Helvetica, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-3" fill="#111">WEEK</text>
+  <text x="56" y="730" font-family="Helvetica, Arial, sans-serif" font-size="110" font-weight="800" letter-spacing="-2" fill="none" stroke="#111" stroke-width="2.5">2026</text>
+  <text x="60" y="790" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#111">TALKS · WORKSHOPS · EXHIBITION</text>
+  <text x="540" y="790" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#e63b2e">DHAKA</text>
+  <g>
+    <rect x="16" y="16" width="86" height="26" rx="13" fill="#000" fill-opacity=".55"/>
+    <text x="59" y="34" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">SAMPLE</text>
+  </g>
+</svg>

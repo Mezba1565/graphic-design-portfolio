@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#0f2a3f"/>
+  <path d="M80 236 q 40 -40 80 0 t 80 0 t 80 0" stroke="#5ec8d8" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M80 286 q 40 -40 80 0 t 80 0 t 80 0" stroke="#f7c548" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="76" y="396" font-family="Helvetica, Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="-2" fill="#ffffff">nodi</text>
+  <text x="82" y="432" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#9fb3c4">RIVER CRUISES · BANGLADESH</text>
+  <rect x="460" y="70" width="280" height="460" rx="18" fill="#163a55"/>
+  <text x="490" y="210" font-family="Helvetica, Arial, sans-serif" font-size="120" font-weight="700" fill="#ffffff">Aa</text>
+  <text x="492" y="250" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#9fb3c4">Primary typeface · Helvetica Bold</text>
+  <text x="492" y="300" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#9fb3c4">PALETTE</text>
+  <circle cx="512" cy="350" r="24" fill="#5ec8d8"/>
+  <circle cx="572" cy="350" r="24" fill="#f7c548"/>
+  <circle cx="632" cy="350" r="24" fill="#ffffff"/>
+  <circle cx="692" cy="350" r="24" fill="#0f2a3f" stroke="#5ec8d8" stroke-width="2"/>
+  <text x="492" y="430" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#9fb3c4">TONE OF VOICE</text>
+  <text x="492" y="462" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#ffffff">Calm. Warm. Always</text>
+  <text x="492" y="490" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#ffffff">close to the water.</text>
+  <g>
+    <rect x="16" y="16" width="86" height="26" rx="13" fill="#000" fill-opacity=".55"/>
+    <text x="59" y="34" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">SAMPLE</text>
+  </g>
+</svg>

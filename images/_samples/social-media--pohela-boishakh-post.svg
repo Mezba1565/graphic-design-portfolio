@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#fff8ef"/>
+  <rect width="800" height="70" fill="#c8102e"/>
+  <rect y="730" width="800" height="70" fill="#c8102e"/>
+  <g fill="#fff8ef">
+    <circle cx="40" cy="35" r="7"/><circle cx="120" cy="35" r="7"/><circle cx="200" cy="35" r="7"/><circle cx="280" cy="35" r="7"/>
+    <circle cx="360" cy="35" r="7"/><circle cx="440" cy="35" r="7"/><circle cx="520" cy="35" r="7"/><circle cx="600" cy="35" r="7"/>
+    <circle cx="680" cy="35" r="7"/><circle cx="760" cy="35" r="7"/>
+  </g>
+  <g stroke="#c8102e" stroke-width="10" stroke-linecap="round">
+    <line x1="400" y1="140" x2="400" y2="110"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(30 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(60 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(90 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(120 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(150 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(180 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(210 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(240 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(270 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(300 400 320)"/>
+    <line x1="400" y1="140" x2="400" y2="110" transform="rotate(330 400 320)"/>
+  </g>
+  <circle cx="400" cy="320" r="150" fill="#c8102e"/>
+  <circle cx="400" cy="320" r="108" fill="#ffb703"/>
+  <circle cx="400" cy="320" r="62" fill="#fff8ef"/>
+  <circle cx="400" cy="320" r="22" fill="#c8102e"/>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-style="italic" font-weight="700" fill="#c8102e">Shubho Noboborsho</text>
+  <text x="403" y="620" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="7" fill="#222">POHELA BOISHAKH 1433</text>
+  <text x="400" y="772" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="2" fill="#fff8ef">@yourbrand</text>
+  <g>
+    <rect x="16" y="86" width="86" height="26" rx="13" fill="#000" fill-opacity=".55"/>
+    <text x="59" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">SAMPLE</text>
+  </g>
+</svg>

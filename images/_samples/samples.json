@@ -1,0 +1,57 @@
+{
+  "_comment": "Metadata for the sample placeholders. They are shown only while images/<category>/ has no real work.",
+  "branding--lumen-coffee-identity.svg": {
+    "title": "Lumen Coffee — identity",
+    "description": "Logo, wordmark and colour palette for a fictional Dhaka coffee roaster. Sample placeholder: replace with your own work.",
+    "tools": ["Adobe Illustrator"],
+    "year": "2026",
+    "client": "Concept project",
+    "featured": true
+  },
+  "branding--nodi-brand-board.svg": {
+    "title": "Nodi — brand board",
+    "description": "Brand board for a river-cruise company: wave mark, type, palette and tone of voice. Sample placeholder.",
+    "tools": ["Adobe Illustrator", "Figma"],
+    "year": "2026",
+    "client": "Concept project"
+  },
+  "posters--design-week-2026.svg": {
+    "title": "Design Week 2026",
+    "description": "Swiss-style event poster built on a strict grid with one bold colour. Sample placeholder.",
+    "tools": ["Adobe Illustrator"],
+    "year": "2026",
+    "featured": true
+  },
+  "posters--monsoon-music-fest.svg": {
+    "title": "Monsoon Music Fest",
+    "description": "Open-air festival poster: rain, moonlight and layered waves. Sample placeholder.",
+    "tools": ["Adobe Photoshop", "Adobe Illustrator"],
+    "year": "2026"
+  },
+  "social-media--pohela-boishakh-post.svg": {
+    "title": "Pohela Boishakh post",
+    "description": "Bengali New Year (1433) greeting for Instagram and Facebook in traditional red and white. Sample placeholder.",
+    "tools": ["Canva", "Adobe Illustrator"],
+    "year": "2026"
+  },
+  "illustration--river-at-dusk.svg": {
+    "title": "River at dusk",
+    "description": "Flat vector landscape with a nouka (country boat) on a Bangladeshi river. Sample placeholder.",
+    "tools": ["Adobe Illustrator"],
+    "year": "2026"
+  },
+  "ui-ux--fitness-app-screens.svg": {
+    "title": "Pulse — fitness app UI",
+    "description": "Three key screens of a fitness app concept: today, workouts and progress. Sample placeholder.",
+    "tools": ["Figma"],
+    "year": "2026",
+    "client": "Concept project"
+  },
+  "print--business-card-set.svg": {
+    "title": "Studio Kolom — business cards",
+    "description": "Two-sided business card for a fictional design studio. Sample placeholder.",
+    "tools": ["Adobe InDesign", "Adobe Illustrator"],
+    "year": "2026",
+    "client": "Concept project"
+  }
+}

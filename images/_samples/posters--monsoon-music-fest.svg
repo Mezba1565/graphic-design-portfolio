@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1f4b"/>
+      <stop offset="1" stop-color="#0d7a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" fill="url(#sky)"/>
+  <circle cx="455" cy="165" r="72" fill="#f9d56e"/>
+  <g stroke="#ffffff" stroke-opacity=".28" stroke-width="2" stroke-linecap="round">
+    <line x1="60" y1="60" x2="48" y2="110"/><line x1="140" y1="140" x2="128" y2="190"/>
+    <line x1="230" y1="40" x2="218" y2="90"/><line x1="320" y1="120" x2="308" y2="170"/>
+    <line x1="100" y1="250" x2="88" y2="300"/><line x1="270" y1="230" x2="258" y2="280"/>
+    <line x1="360" y1="300" x2="348" y2="350"/><line x1="540" y1="290" x2="528" y2="340"/>
+    <line x1="40" y1="380" x2="28" y2="430"/><line x1="190" y1="330" x2="178" y2="380"/>
+    <line x1="560" y1="60" x2="548" y2="110"/><line x1="420" y1="300" x2="408" y2="350"/>
+  </g>
+  <text x="300" y="440" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="2" fill="#ffffff">MONSOON</text>
+  <text x="306" y="490" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="300" letter-spacing="12" fill="#ffffff">MUSIC FEST</text>
+  <text x="300" y="540" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#f9d56e">JULY 2026 · OPEN AIR · LIVE</text>
+  <path d="M0 650 C 100 610, 200 690, 300 650 S 500 610, 600 650 V 850 H 0 Z" fill="#0b5563" fill-opacity=".85"/>
+  <path d="M0 720 C 120 690, 240 750, 360 715 S 540 690, 600 715 V 850 H 0 Z" fill="#073b45"/>
+  <g>
+    <rect x="16" y="16" width="86" height="26" rx="13" fill="#000" fill-opacity=".55"/>
+    <text x="59" y="34" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">SAMPLE</text>
+  </g>
+</svg>

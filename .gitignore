@@ -1,0 +1,23 @@
+# Design source files: export JPG/PNG/WebP for the site, keep the sources elsewhere
+*.psd
+*.ai
+*.indd
+*.xd
+*.sketch
+*.fig
+*.cdr
+*.eps
+*.tif
+*.tiff
+*.heic
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
