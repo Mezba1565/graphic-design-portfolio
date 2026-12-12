@@ -18,6 +18,8 @@ no fonts, scripts or images from the internet. You can also put it online later 
 >
 > This project was rebuilt in 2026 with AI assistance.
 
+**Full guide: [GUIDE.md](GUIDE.md)**. It explains how the project was built (tools, structure, main steps, design choices) and gives a step-by-step guide to setting it up, adding your work and using it offline.
+
 The 8 images that ship with the repo are **sample placeholders** (marked "SAMPLE"). They were made for
 this scaffold, and the brands in them are fictional. They disappear automatically as soon as you add your own work.
 
