@@ -7,6 +7,8 @@ folder, run one command, and the gallery builds itself.
 No frameworks, no build step and no npm. It is plain HTML, CSS and JavaScript, plus one small Python script.
 It works when you double-click `index.html` and also when you host it for free on GitHub Pages.
 
+**Live site:** <https://mezba1565.github.io/graphic-design-portfolio/>
+
 ![Portfolio home page with the sample gallery](docs/screenshot.png)
 
 | Lightbox with project details | |
@@ -147,10 +149,15 @@ Empty links are hidden. You can add other keys such as `facebook`, `youtube`, `x
 
 ## Publish it free on GitHub Pages
 
-1. Push this repository to GitHub (it already is, if you are reading this there).
+Pages is already switched on for this repository (see the live site link at the top). To publish a fork or a copy:
+
+1. Push the repository to GitHub.
 2. On GitHub, go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and click **Save**.
 4. After a minute the site is live at `https://<your-username>.github.io/graphic-design-portfolio/`.
+
+Keep the empty `.nojekyll` file: without it GitHub Pages skips folders that start with `_`, and the
+sample images in `images/_samples/` would not load.
 
 Every time you add work, run `python tools/build_gallery.py`, then commit and push. The site updates by itself.
 
